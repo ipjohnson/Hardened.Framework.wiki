@@ -36,3 +36,6 @@ Execute custom token
 
 ## {{ ^Raw CSharp }}
 output raw csharp
+
+## {{ >subTemplate Model }}
+Render sub template using Model as input.
