@@ -22,6 +22,9 @@ Templates should start with a model tag. This specifies the model type
 ## {{ using namespace }}
 Add namespace to template csharp file
 
+## {{ inject type variableName }}
+inject service from `IServiceProvider` into template variable
+
 ## {{ property }}
 Output property
 
