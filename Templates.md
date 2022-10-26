@@ -34,5 +34,5 @@ Loop through IEnumerable executing template foreach instance
 ## {{ $CustomToken }}
 Execute custom token 
 
-## {{ /Raw CSharp }}
+## {{ ^Raw CSharp }}
 output raw csharp
