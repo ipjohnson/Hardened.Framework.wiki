@@ -31,6 +31,9 @@ Output property
 ## {{ #each IEnumerable }}
 Loop through IEnumerable executing template foreach instance
 
+## {{ #if <boolean logic> }}
+If block used to control flow logic, can be paired with an `else` or `else if`
+
 ## {{ $CustomToken }}
 Execute custom token 
 
